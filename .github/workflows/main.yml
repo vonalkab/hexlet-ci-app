@@ -23,8 +23,8 @@ jobs:
       - run: mise run test
 
   verify:
-  name: CI result
-  needs: [lint, test]
-  runs-on: ubuntu-26.04
-  steps:
-    - run: echo "All checks passed"
+    name: CI result
+    needs: [lint, test]
+    runs-on: ubuntu-26.04
+    steps:
+      - run: echo "All checks passed"
